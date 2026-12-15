@@ -1,5 +1,5 @@
 class Can < Formula
-  version "0.9.0"
+  version "0.10.0"
   desc "Cross-platform command line tool for moving files to the trash"
   homepage "https://github.com/joshvoigts/can"
   license "MIT"
@@ -8,11 +8,11 @@ class Can < Formula
   on_macos do
     on_arm do
       url "https://github.com/joshvoigts/can/releases/download/v#{version}/can-#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "56f5bd3137dafb68788ba2f5c121edcd26ba2702504aa8d208d295eaf5325cca"
+      sha256 "47f197bc5745620822437e443e1b1861f35b608de91c2b1e708e9955c6b47eda"
     end
     on_intel do
       url "https://github.com/joshvoigts/can/releases/download/v#{version}/can-#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "71d60780a4640ff458c66e6c2d00905968bfb3731d7e9f9801f8454999a96f6a"
+      sha256 "3f1a265e82745bc6d2e5152550e215f686e8e665285fe0a74f80fce7edaf5e3e"
     end
   end
 
