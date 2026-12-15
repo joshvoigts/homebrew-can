@@ -3,7 +3,7 @@ class Can < Formula
   desc "Cross-platform command line tool for moving files to the trash"
   homepage "https://github.com/joshvoigts/can"
   license "MIT"
-  depends_on macos: ">= :sequoia"
+  depends_on macos: :sequoia
 
   on_arm do
     url "https://github.com/joshvoigts/can/releases/download/v#{version}/can-#{version}-aarch64-apple-darwin.tar.gz"
